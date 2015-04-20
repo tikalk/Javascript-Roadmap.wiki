@@ -11,18 +11,18 @@ we’ll create a todo list application as described at [todomvc.com].
 [github repository of solutions to the practical’s steps].
 
 ## Practicals - Table Of Contents  
-1. [Javascript Basics](# Javascript Basics)
-  1. [step 1](#step 1a)
-  1. [step 2](#step 2)
-1. [Practicals - Javascript - DOM](# Practicals - Javascript - DOM)
-  1. [step 3](#step 3)
-1. [Jquery](# Practicals - jQuery)
-  1. [step 4](#step 4)
-  1. [step 5](#step 5)
-1. [OOP](# OOP)
-  1. [step 6](#step 6)
-  1. [step 7](#step 7)
-  1. [step 8](#step 8)
+1. [Javascript Basics](#javascript-basics)
+  1. [step 1](#step-1a)
+  1. [step 2](#step-2)
+1. [Javascript DOM](#javascript-dom)
+  1. [step 3](#step-3)
+1. [Jquery](#Practicals-jQuery)
+  1. [step 4](#step-4)
+  1. [step 5](#step-5)
+1. [OOP](#OOP)
+  1. [step 6](#step-6)
+  1. [step 7](#step-7)
+  1. [step 8](#step-8)
 
 ## Javascript Basics
 ### step 1a
@@ -67,7 +67,7 @@ should support these methods:
 3. archive todo item (should get the todo Item object)
 4. get archived items (Array.filter)
   
-## Practicals - Javascript - DOM
+## Javascript DOM
 
 ### step 3
 This step should create a Todo List View for the Todo List factory.
