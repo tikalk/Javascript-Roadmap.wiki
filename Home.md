@@ -10,7 +10,16 @@ The Workshop consists these:
 we’ll create a todo list application as described at [todomvc.com].  
 [github repository of solutions to the practical’s steps].
 
-## Practicals - Javascript the language
+## Practicals - Javascript the language  
+1. [step 1](#step 1a)
+1. [step 2](#step 2)
+1. [step 3](#step 3)
+1. [step 4](#step 4)
+1. [step 5](#step 5)
+1. [step 6](#step 6)
+1. [step 7](#step 7)
+1. [step 8](#step 8)
+
 ### step 1a
 create a TodoApp object.
 the TodoApp object should have few properties:
@@ -131,7 +140,8 @@ This step should create more filters by extending or enhancing the main Filter p
   2. second way - up to you :)
 2. The list view should be filtered by the search filter value.
 
-### step 8 (bonus)
+### step 8
+*(bonus)*  
 use localStorage to store the first data.json so items can be retrieved from the storage on the next time the app load.
 Add a “refresh” method which will fetch items from the “data.json” and will override the existing items saved in the model.
 
