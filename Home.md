@@ -1,7 +1,7 @@
 # Introduction to JS - Practice
 These are javascript challenges relevant to Tikal’s JS Roadmap Workshop.
 The Workshop consists these:
-* Introduction to Javascript - The Lnaguage
+* Introduction to Javascript - The Language
 * Introduction to DOM Scripting
 * Introduction to jQuery
 * Introduction to OOP with Javascript  
@@ -10,16 +10,21 @@ The Workshop consists these:
 we’ll create a todo list application as described at [todomvc.com].  
 [github repository of solutions to the practical’s steps].
 
-## Practicals - Javascript the language  
-1. [step 1](#step 1a)
-1. [step 2](#step 2)
-1. [step 3](#step 3)
-1. [step 4](#step 4)
-1. [step 5](#step 5)
-1. [step 6](#step 6)
-1. [step 7](#step 7)
-1. [step 8](#step 8)
+## Practicals - Table Of Contents  
+1. [Javascript Basics](# Javascript Basics)
+  1. [step 1](#step 1a)
+  1. [step 2](#step 2)
+1. [Practicals - Javascript - DOM](# Practicals - Javascript - DOM)
+  1. [step 3](#step 3)
+1. [Jquery](# Practicals - jQuery)
+  1. [step 4](#step 4)
+  1. [step 5](#step 5)
+1. [OOP](# OOP)
+  1. [step 6](#step 6)
+  1. [step 7](#step 7)
+  1. [step 8](#step 8)
 
+## Javascript Basics
 ### step 1a
 create a TodoApp object.
 the TodoApp object should have few properties:
