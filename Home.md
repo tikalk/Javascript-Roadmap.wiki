@@ -16,10 +16,10 @@ we’ll create a todo list application as described at [todomvc.com].
   1. [step 2](#step-2)
 1. [Javascript DOM](#javascript-dom)
   1. [step 3](#step-3)
-1. [Jquery](#Practicals-jQuery)
+1. [Jquery](#practicals-jquery)
   1. [step 4](#step-4)
   1. [step 5](#step-5)
-1. [OOP](#OOP)
+1. [OOP](#oop)
   1. [step 6](#step-6)
   1. [step 7](#step-7)
   1. [step 8](#step-8)
@@ -89,7 +89,7 @@ The Todo List View should get the Todo List (a reference, acting as a model) and
 2. It should have a render method which will render the todo list.
 3. It should create a single todoView for each item
 
-## Practicals - jQuery
+## Practicals jQuery
 ### step 4
 this step should connect step 2 and step 3.
 1. Convert step 3 to use jquery instead of native javascript methods.
@@ -120,7 +120,8 @@ eventually, the todo app should work the same as in the previous step.
 should have a **“fetch”** method which will populate the “this.items” with new the result.
 The “fetch” method should return a promise object (look at $.ajax api).
 The “view.render()” should be invoked after a promise “done” state.
-BONUS - you can also handle an “error state” with **promises** and notify the user with error.
+**BONUS** - you can also handle an “error state” with **promises** and notify the user with error.
+
 ### OOP - Filters
 The filters should:
 1. show only “done” todo
