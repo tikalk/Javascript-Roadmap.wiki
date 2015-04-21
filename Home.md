@@ -26,23 +26,25 @@ we’ll create a todo list application as described at [todomvc.com].
 
 ## Javascript Basics
 ### step 1a
-create a TodoApp object.
-the TodoApp object should have few properties:
-1. list - a function that should log few items to the console
+create a TodoApp object.  
+the TodoApp object should have few properties:  
+1. list - a function that should log few items to the console  
 2. filters - a function that should log few filters (strings) to the console
 
 ### step 1b
 create a todo item prototype - TodoItem
-should get an object with these properties: description
-the object will add these properties: description (string), isDone (boolean)
+should get an object with these properties: description.  
+the object will add these properties:  
+description (string)  
+isDone (boolean)  
 should support these methods:
 1. mark as done
 2. mark as undone
 3. edit description
 // should create date for each
 
-create a todo factory object (singleton) that will have:
-1. create method - to create a new todo
+create a todo factory object (singleton) that will have:  
+1. create method - to create a new todo  
 BONUS upon creation, it will log the new item to the console
 
 ### step 2
