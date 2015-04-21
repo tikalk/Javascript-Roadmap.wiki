@@ -35,12 +35,12 @@ the TodoApp object should have few properties:
 create a todo item prototype - TodoItem
 should get an object with these properties: description.  
 the object will add these properties:  
-description (string)  
-isDone (boolean)  
-should support these methods:
-1. mark as done
-2. mark as undone
-3. edit description
+* description (string)  
+* isDone (boolean)  
+should support these methods:  
+1. mark as done  
+2. mark as undone  
+3. edit description  
 // should create date for each
 
 create a todo factory object (singleton) that will have:  
