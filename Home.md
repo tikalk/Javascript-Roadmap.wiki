@@ -51,8 +51,8 @@ BONUS upon creation, it will log the new item to the console
 * use [devdocs.io]  
 
 #### Todo Item
-* create a unique id for each todo item (try using Date, Math.rand)
-* add a new property - isArchived
+* create a unique id for each todo item (try using Date, Math.rand)  
+* add a new property - isArchived  
 
 #### Factory
 this object will replace the todo factory object
@@ -71,69 +71,69 @@ should support these methods:
   
 ## Javascript DOM
 
-### step 3
-This step should create a Todo List View for the Todo List factory.
+### step 3  
+This step should create a Todo List View for the Todo List factory.  
 
-create an array of **json** objects of todo items (4-5 items).
-loop through this array and create a Todo Item View for each Todo Item Model (JSON).
+create an array of **json** objects of todo items (4-5 items).  
+loop through this array and create a Todo Item View for each Todo Item Model (JSON).  
 
 #### TodoItemView
-it should:
-1. get a TodoItem Instance (model) as a model
-2. set class attribute of “todo-item”
-3. set text content as some description (lorem dolor...something...)
-4. create an inner input (of type ‘checkbox’) element which its “checked” property should be set to true if the todo item is “done”
-5. create an event listener of “click” for the input - the callback function should update the done property of the todo item model as well as toggle a class of “done” according to the ‘checked’ property on the parent element (the div)
+it should:  
+1. get a TodoItem Instance (model) as a model  
+2. set class attribute of “todo-item”  
+3. set text content as some description (lorem dolor...something...)  
+4. create an inner input (of type ‘checkbox’) element which its “checked” property should be set to true if the todo item is “done”  
+5. create an event listener of “click” for the input - the callback function should update the done property of the todo item model as well as toggle a class of “done” according to the ‘checked’ property on the parent element (the div)  
 
 #### TodoListView
-The Todo List View should get the Todo List (a reference, acting as a model) and render the items.
-1. It should get a TodoList instance as a model.
-2. It should have a render method which will render the todo list.
-3. It should create a single todoView for each item
+The Todo List View should get the Todo List (a reference, acting as a model) and render the items.  
+1. It should get a TodoList instance as a model.  
+2. It should have a render method which will render the todo list.  
+3. It should create a single todoView for each item  
 
-## Practicals jQuery
+## Practicals jQuery  
 ### step 4
-this step should connect step 2 and step 3.
-1. Convert step 3 to use jquery instead of native javascript methods.
-  1. Please use **$.proxy** wisely for keeping the context of “this” where necessary.
-2. Divide each object to its own file.
-3. add “remove” for both view and model for a todo item (should be able to delete)
-  1. the html should display a “remove” button for each todo
-  2. add a proper “removeEventListener” (jquery “off”) for each ItemView
+this step should connect step 2 and step 3.  
+1. Convert step 3 to use jquery instead of native javascript methods.  
+  1. Please use **$.proxy** wisely for keeping the context of “this” where necessary.  
+2. Divide each object to its own file.  
+3. add “remove” for both view and model for a todo item (should be able to delete)  
+  1. the html should display a “remove” button for each todo  
+  2. add a proper “removeEventListener” (jquery “off”) for each ItemView  
 
 ### step 5
-using **jquery**, please add these operations to the **list view** (and according to the item view):
-1. add item view
-2. remove items
-This step should emulate a full todo application where you can add todo items from the ui.
+using **jquery**, please add these operations to the **list view** (and according to the item view):  
+1. add item view  
+2. remove items  
+This step should emulate a full todo application where you can add todo items from the ui.  
 
 ## OOP
 ### step 6
-complete refactoring of the app by adding finishes touches with jquery.
-1. This step should create filters for the todos.
-2. This step should use ajax for fetching the data.json for the TodoList.
+complete refactoring of the app by adding finishes touches with jquery.  
+1. This step should create filters for the todos.  
+2. This step should use ajax for fetching the data.json for the TodoList.  
 
 ### Ajax
-create a new file (data.json) and move the json todo objects from “start.js”.
-TodoList object should get a url source in its constructor to initiate an ajax call to fetch the items.
-use promises in ajax
-eventually, the todo app should work the same as in the previous step.
-### TodoList
-should have a **“fetch”** method which will populate the “this.items” with new the result.
-The “fetch” method should return a promise object (look at $.ajax api).
-The “view.render()” should be invoked after a promise “done” state.
-**BONUS** - you can also handle an “error state” with **promises** and notify the user with error.
+create a new file (data.json) and move the json todo objects from “start.js”.  
+TodoList object should get a url source in its constructor to initiate an ajax call to fetch the items.  
+use promises in ajax  
+eventually, the todo app should work the same as in the previous step.  
+### TodoList  
+should have a **“fetch”** method which will populate the “this.items” with new the result.  
+The “fetch” method should return a promise object (look at $.ajax api).  
+The “view.render()” should be invoked after a promise “done” state.  
+**BONUS** - you can also handle an “error state” with **promises** and notify the user with error.  
 
 ### OOP - Filters
-The filters should:
-1. show only “done” todo
-2. show all todos (done and not done)
-3. show “not done” todos
+The filters should:  
+1. show only “done” todo  
+2. show all todos (done and not done)  
+3. show “not done” todos  
 
 ### Filter
-1. should be a prototype object (as a Model)
-2. should also have dom button element (as A View)
-3. should display the value of the filter (“done”)
+1. should be a prototype object (as a Model)  
+2. should also have dom button element (as A View)  
+3. should display the value of the filter (“done”)  
 4. should be 2 value switch  
 
 Create a FiltersView which should get a list of filters (configuration) and a selector to render it to. This view should create a FilterView for each filter. It should trigger a “change” event for anyone who’de like to register to this event.
